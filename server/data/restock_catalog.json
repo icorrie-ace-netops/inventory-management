@@ -1,0 +1,11 @@
+[
+  {"item_sku": "WDG-001", "unit_cost": 24.99, "stock_on_hand": 275, "lead_time_days": 7},
+  {"item_sku": "BRG-102", "unit_cost": 89.50, "stock_on_hand": 120, "lead_time_days": 14},
+  {"item_sku": "GSK-203", "unit_cost": 12.75, "stock_on_hand": 380, "lead_time_days": 9},
+  {"item_sku": "MTR-304", "unit_cost": 445.00, "stock_on_hand": 35, "lead_time_days": 21},
+  {"item_sku": "FLT-405", "unit_cost": 8.25, "stock_on_hand": 850, "lead_time_days": 5},
+  {"item_sku": "VLV-506", "unit_cost": 156.00, "stock_on_hand": 100, "lead_time_days": 12},
+  {"item_sku": "PSU-501", "unit_cost": 18.99, "stock_on_hand": 420, "lead_time_days": 10},
+  {"item_sku": "SNR-420", "unit_cost": 34.00, "stock_on_hand": 90, "lead_time_days": 8},
+  {"item_sku": "CTL-330", "unit_cost": 62.00, "stock_on_hand": 40, "lead_time_days": 16}
+]

@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -126,6 +127,59 @@ export default {
       status: 'Status',
       expectedDelivery: 'Expected Delivery',
       actualDelivery: 'Actual Delivery'
+    },
+    // Restocking orders placed from the Restocking tab
+    submitted: {
+      title: 'Submitted Orders',
+      description: 'Restocking orders placed from the Restocking tab',
+      empty: 'No restocking orders have been submitted yet. Place one from the Restocking tab.',
+      loadError: 'Could not load submitted orders',
+      status: 'Submitted',
+      table: {
+        submittedOn: 'Submitted',
+        leadTime: 'Lead Time'
+      },
+      days: '{count} days'
+    }
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Set a budget and restock the forecast items that need it most',
+    loadError: 'Failed to load restocking data',
+    budget: 'Budget',
+    budgetHelp: 'Drag to set how much you can spend. Items are added in priority order until the budget is used.',
+    orderTotal: 'Order Total',
+    remaining: 'Remaining',
+    longestLeadTime: 'Longest Lead Time',
+    days: '{count} days',
+    recommended: 'Recommended Items',
+    itemsSelected: '{selected} of {count} selected',
+    empty: 'No items fit within this budget. Increase the budget to see recommendations.',
+    openBacklog: 'Open backlog',
+    placeOrder: 'Place Order',
+    placing: 'Placing order...',
+    placeError: 'Could not place the order',
+    orderPlaced: 'Order {orderNumber} placed. The longest lead time is {days} days.',
+    viewOrders: 'View in Orders',
+    covered: 'No restocking needed',
+    coveredNote: 'Stock on hand already covers the forecast for these items.',
+    trend: {
+      increasing: 'Increasing',
+      stable: 'Stable',
+      decreasing: 'Decreasing'
+    },
+    table: {
+      select: 'Select',
+      item: 'Item',
+      trend: 'Trend',
+      forecast: 'Forecast',
+      onHand: 'On Hand',
+      quantity: 'Order Qty',
+      unitCost: 'Unit Cost',
+      lineCost: 'Cost',
+      leadTime: 'Lead Time'
     }
   },
 
